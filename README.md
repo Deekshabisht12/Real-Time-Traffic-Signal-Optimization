@@ -10,6 +10,19 @@ The project aims to combine **Artificial Intelligence, data analysis, and real-t
 > **Note:** This repository is created for the OMNIKON Hackathon Round 1 submission. At this stage, a working implementation is not mandatory.
 
 ---
+## 👥 Team
+
+**Team TRAFFIQ**
+Developed for the OMNIKON Hackathon 2026.
+## 👥 Team & Contributors
+| Team Member | GitHub Username | Role |
+|---|---|---|
+| Deeksha Bisht | @your-github-username | Team Lead / AI-ML | | Frontend Developer |
+| Utkarsh Pratap Singh | @github-username | Backend Developer | | Research & Documentation | 
+
+### Contributors
+
+All team members are contributors to the TRAFFIQ project and are responsible for their respective areas of development.
 
 ## 🎯 Problem Statement
 
